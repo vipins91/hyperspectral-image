@@ -1,0 +1,4 @@
+status: completed
+epoch: 99
+num_bands (learned, uncertainty-calibrated): 24, [1, 2, 3, 11, 18, 19, 22, 24, 35, 36, 42, 48, 61, 62, 68, 69, 72, 73, 74, 77, 83, 84, 102, 103]
+redundancy_alpha (learned): 0.7313
